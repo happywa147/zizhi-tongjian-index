@@ -1,0 +1,17 @@
+chronicle_group_trad,chronicle_group_simp,chronicle_group_en,volume_start,volume_end,volume_count,start_year_ce,end_year_ce,start_year_display,end_year_display
+周紀,周纪,Zhou Chronicle,1,5,5,-403,-256,403 BCE,256 BCE
+秦紀,秦纪,Qin Chronicle,6,8,3,-255,-207,255 BCE,207 BCE
+漢紀,汉纪,Han Chronicle,9,68,60,-206,219,206 BCE,219 CE
+魏紀,魏纪,Wei Chronicle,69,78,10,220,264,220 CE,264 CE
+晉紀,晋纪,Jin Chronicle,79,118,40,265,419,265 CE,419 CE
+宋紀,宋纪,Liu Song Chronicle,119,134,16,420,478,420 CE,478 CE
+齊紀,齐纪,Southern Qi Chronicle,135,144,10,479,501,479 CE,501 CE
+梁紀,梁纪,Liang Chronicle,145,166,22,502,556,502 CE,556 CE
+陳紀,陈纪,Chen Chronicle,167,176,10,557,588,557 CE,588 CE
+隋紀,隋纪,Sui Chronicle,177,184,8,589,617,589 CE,617 CE
+唐紀,唐纪,Tang Chronicle,185,265,81,618,906,618 CE,906 CE
+後梁紀,后梁纪,Later Liang Chronicle,266,271,6,907,922,907 CE,922 CE
+後唐紀,后唐纪,Later Tang Chronicle,272,279,8,923,935,923 CE,935 CE
+後晉紀,后晋纪,Later Jin Chronicle,280,285,6,936,946,936 CE,946 CE
+後漢紀,后汉纪,Later Han Chronicle,286,289,4,947,950,947 CE,950 CE
+後周紀,后周纪,Later Zhou Chronicle,290,294,5,951,959,951 CE,959 CE

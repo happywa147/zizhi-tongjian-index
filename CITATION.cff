@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, digital humanities tools, or blog articles, please cite it using the metadata below."
+title: "Zizhi Tongjian 294-Volume Chronological & Permanent-Link Index (《资治通鉴》294卷编年与永久链接索引)"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: "CC-BY-4.0"
+url: "https://liwengtang.com/tongjian/"
+repository-code: "https://github.com/happywa147/zizhi-tongjian-index"
+authors:
+  - family-names: "Yang"
+    given-names: "Jianli"
+    alias: "Lonny Yang / 杨舰理"
+    affiliation: "Liwengtang (笠翁堂)"
+keywords:
+  - "Zizhi Tongjian"
+  - "资治通鉴"
+  - "Chinese history"
+  - "chronology"
+  - "digital humanities"
+  - "open data"
+abstract: "A structured, copyright-clean bibliographic and chronological index of all 294 volumes and 16 dynastic chronicles of Sima Guang's Zizhi Tongjian (403 BCE–959 CE), cross-verified by Sexagenary cycle mathematics and linked to stable reading URLs at https://liwengtang.com/tongjian/."
